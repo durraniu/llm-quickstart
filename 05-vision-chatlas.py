@@ -1,9 +1,9 @@
-from chatlas import ChatOpenAI, content_image_file
+from chatlas import ChatGoogle, content_image_file
 from dotenv import load_dotenv
 
 load_dotenv()  # Loads OPENAI_API_KEY from the .env file
 
-chat = ChatOpenAI(model="gpt-4.1")
+chat = ChatGoogle()
 
 chat.chat(
     content_image_file("photo.jpg"),

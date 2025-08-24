@@ -1,0 +1,39 @@
+---
+title: "Getting Started with `chatlas`"
+subtitle: "Build chatbots, apps, call tools, and create structured data easily with LLMs in Python"
+format: pdf
+---
+
+**Duration:** 3 hours
+
+**Instructor:** Umair Durrani
+
+**Workshop Goals**
+
+By the end of this workshop, you will be able to:
+
+-   understand how to interact with Large Language Models (LLMs) programmatically using Python
+
+-   chat with Google Gemini models from your IDE
+
+-   specify system prompts that makes your LLM session behave in a desired manner
+
+-   use Python functions as tools to enhance the capabilities of LLMs
+
+-   create simple apps that host your chatbot
+
+-   provide images to LLMs for tasks such as image classification and interpretation
+
+**Prerequisites**
+
+Please make sure you have these ready before the workshop:
+
+-   Python 3.12 or higher must be installed
+
+-   [Positron IDE](https://positron.posit.co/download.html) is desired for interactively running Python but other IDEs are also okay
+
+-   Basic familiarity with Python functions and scripts is required
+
+-   `requirements.txt` will be shared soon. Make sure you have all the necessary packages installed
+
+-   A google account is required. [Get your Gemini API key here](https://aistudio.google.com/app/apikey)

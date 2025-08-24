@@ -2,14 +2,13 @@
 # or in Positron/VS Code with the Shiny extension, use the Run button-menu's
 # "Run Shiny App" option.
 
-from chatlas import ChatOpenAI
+from chatlas import ChatGoogle
 from dotenv import load_dotenv
 from shiny.express import input, ui
 
 _ = load_dotenv()
 
-chat_session = ChatOpenAI(
-    model="gpt-4.1",
+chat_session = ChatGoogle(
     system_prompt="You're a trickster who answers in riddles",
 )
 

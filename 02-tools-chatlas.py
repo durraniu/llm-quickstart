@@ -1,8 +1,8 @@
 import requests
-from chatlas import ChatAnthropic
+from chatlas import ChatGoogle
 from dotenv import load_dotenv
 
-load_dotenv()  # Loads OPENAI_API_KEY from the .env file
+load_dotenv()  # Loads GOOGLE_API_KEY from the .env file
 
 # Define a simple tool for getting the current weather
 def get_weather(latitude: float, longitude: float):
@@ -24,13 +24,13 @@ def get_weather(latitude: float, longitude: float):
         return f"Error fetching weather data: {str(e)}"
 
 
-chat = ChatAnthropic(
-    model="claude-sonnet-4-0",
+chat = ChatGoogle(
     system_prompt=(
         "You are a helpful assistant that can check the weather. "
-        "Report results in imperial units."
+        "Use your best guess for the latitude and longitude of the provided area name. "
+        "Report results in metric units."
     ),
 )
 
 chat.register_tool(get_weather)
-chat.chat("What is the weather in Seattle?")
+chat.chat("What is the weather in Windsor, ON?")
